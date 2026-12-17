@@ -1,5 +1,5 @@
 context:
-  version: "0.8.2"
+  version: "0.8.3"
 
 package:
   name: veccore
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/root-project/veccore/archive/v${{ version }}.tar.gz
-  sha256: 1268bca92acf00acd9775f1e79a2da7b1d902733d17e283e0dd5e02c41ac9666
+  sha256: 1604eee2775d32bceb80d673f4e3c58d3239d947940d0f3fb49c8fb2591e75a8
 
 build:
   script:
@@ -18,7 +18,7 @@ build:
     - if: build_platform == target_platform
       then: ctest --test-dir build --output-on-failure
     - cmake --install build
-  number: 3
+  number: 0
   skip:
     - win
 
